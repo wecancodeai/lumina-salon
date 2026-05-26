@@ -1,0 +1,674 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lumina Salon • Premium Hair Studio in Portland</title>
+  <meta name="description" content="Lumina Salon offers precision haircuts, luminous color, and luxury treatments in an intimate, elevated studio in downtown Portland. Book your appointment today.">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            'serif-elegant': ['ui-serif', 'Georgia', 'Cambria', 'Times New Roman', 'Times', 'serif']
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-zinc-950 text-zinc-200 font-sans antialiased">
+
+  <!-- NAVBAR -->
+  <nav class="fixed top-0 left-0 right-0 z-50 bg-zinc-950/95 backdrop-blur-md border-b border-white/10">
+    <div class="max-w-screen-2xl mx-auto">
+      <div class="flex items-center justify-between px-6 h-20">
+        <!-- Logo -->
+        <div class="flex items-center gap-x-3">
+          <div class="w-8 h-8 rounded-full border border-amber-400/70 flex items-center justify-center">
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4 text-amber-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" d="M14.25 6.087c0-.355.186-.676.401-.959.221-.29.349-.66.349-1.003 0-1.036-1.007-1.875-2.25-1.875s-2.25.84-2.25 1.875c0 .344.127.713.349 1.003.215.283.401.604.401.959v0a.75.75 0 01-.75.75H6.75a.75.75 0 01-.75-.75v-.013c0-.355.186-.676.401-.959.221-.29.349-.66.349-1.003 0-1.036-1.007-1.875-2.25-1.875s-2.25.84-2.25 1.875c0 .344.127.713.349 1.003.215.283.401.604.401.959v0" />
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" d="M17.25 15.75l-1.5-1.5m0 0l-1.5 1.5m1.5-1.5v6m-6-6l-1.5 1.5m0 0l-1.5-1.5m1.5 1.5v-6" />
+            </svg>
+          </div>
+          <div>
+            <span class="logo text-2xl font-semibold tracking-[4px] text-white">LUMINA</span>
+            <span class="text-[10px] text-amber-400/70 font-medium tracking-[3px] block -mt-1">SALON</span>
+          </div>
+        </div>
+
+        <!-- Desktop Navigation -->
+        <div class="hidden md:flex items-center gap-x-10 text-sm tracking-widest font-medium">
+          <a href="#services" class="nav-link text-sm uppercase">Services</a>
+          <a href="#gallery" class="nav-link text-sm uppercase">Gallery</a>
+          <a href="#stylists" class="nav-link text-sm uppercase">Stylists</a>
+          <a href="#about" class="nav-link text-sm uppercase">Our Story</a>
+        </div>
+
+        <!-- Book Button + Mobile Menu -->
+        <div class="flex items-center gap-x-3">
+          <button data-action="book"
+                  class="hidden md:block px-6 py-2.5 text-sm font-medium tracking-widest bg-amber-400 hover:bg-amber-300 transition-colors text-zinc-950 rounded-full">
+            BOOK APPOINTMENT
+          </button>
+          
+          <!-- Mobile Hamburger -->
+          <button id="mobile-menu-btn" 
+                  class="md:hidden p-2 text-zinc-400 hover:text-white transition-colors"
+                  aria-expanded="false"
+                  aria-label="Toggle menu">
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="hidden md:hidden border-t border-white/10 bg-zinc-950">
+      <div class="px-6 py-8 flex flex-col gap-y-6 text-sm tracking-[1.5px] font-medium">
+        <a href="#services" class="mobile-nav-link text-white/90 hover:text-amber-400 transition-colors">Services</a>
+        <a href="#gallery" class="mobile-nav-link text-white/90 hover:text-amber-400 transition-colors">Gallery</a>
+        <a href="#stylists" class="mobile-nav-link text-white/90 hover:text-amber-400 transition-colors">Stylists</a>
+        <a href="#about" class="mobile-nav-link text-white/90 hover:text-amber-400 transition-colors">Our Story</a>
+        
+        <div class="pt-4 border-t border-white/10">
+          <button data-action="book"
+                  class="w-full py-3.5 text-sm tracking-[2px] font-medium bg-amber-400 hover:bg-amber-300 transition-colors text-zinc-950 rounded-full">
+            BOOK YOUR APPOINTMENT
+          </button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header class="hero-bg min-h-[100dvh] flex items-center pt-20 relative">
+    <div class="max-w-screen-2xl mx-auto px-6 md:px-12 pb-16">
+      <div class="max-w-3xl">
+        <div class="inline-block px-4 py-1 rounded-full border border-white/30 text-xs tracking-[3px] mb-6 text-white/70">PORTLAND, OREGON • EST 2017</div>
+        
+        <h1 class="text-6xl md:text-7xl lg:text-8xl font-semibold tracking-tighter leading-[0.92] text-white">
+          Artistry in<br>every strand.
+        </h1>
+        
+        <p class="mt-6 max-w-md text-xl text-zinc-200/90 leading-tight">
+          An intimate studio where precision cuts, luminous color, 
+          and deeply personal care come together.
+        </p>
+        
+        <div class="mt-10 flex flex-wrap gap-4">
+          <button data-action="book"
+                  class="btn-gold px-9 py-4 rounded-full text-sm tracking-[2px] font-medium shadow-lg shadow-black/30">
+            RESERVE YOUR APPOINTMENT
+          </button>
+          <a href="#gallery"
+             class="btn-outline px-9 py-4 rounded-full text-sm tracking-[2px] font-medium inline-flex items-center">
+            VIEW THE WORK
+          </a>
+        </div>
+        
+        <div class="mt-14 flex items-center gap-x-8 text-xs tracking-widest text-white/50">
+          <div>BY APPOINTMENT ONLY</div>
+          <div class="w-px h-3 bg-white/30"></div>
+          <div>4 MASTER STYLISTS</div>
+        </div>
+      </div>
+    </div>
+    
+    <!-- Scroll prompt -->
+    <div class="absolute bottom-10 left-1/2 hidden lg:flex flex-col items-center text-[10px] tracking-[3px] text-white/40">
+      <span>SCROLL TO BEGIN</span>
+      <svg xmlns="http://www.w3.org/2000/svg" class="w-3 h-3 mt-1.5 animate-bounce" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M19 14l-7 7m0 0l-7-7m7 7V3" />
+      </svg>
+    </div>
+  </header>
+
+  <!-- ABOUT / OUR STORY -->
+  <section id="about" class="max-w-screen-2xl mx-auto px-6 md:px-12 pt-20 pb-16 border-b border-white/10">
+    <div class="grid md:grid-cols-2 gap-x-16 gap-y-10 items-center">
+      <div>
+        <div class="uppercase tracking-[4px] text-xs text-amber-400/80 mb-3">ESTABLISHED 2017</div>
+        <h2 class="text-5xl md:text-6xl tracking-tighter font-semibold leading-none">A sanctuary<br>for beautiful hair.</h2>
+        
+        <div class="mt-8 max-w-lg text-lg text-zinc-300 leading-relaxed">
+          Lumina was founded on a simple belief: great hair should feel personal, intentional, and timeless. 
+          In our light-filled studio, every guest receives the undivided attention of a master stylist using only the finest products and techniques.
+        </div>
+        
+        <div class="mt-8 flex items-center gap-x-4 text-sm">
+          <div class="flex -space-x-2">
+            <div class="w-7 h-7 rounded-full bg-zinc-800 border border-zinc-700"></div>
+            <div class="w-7 h-7 rounded-full bg-zinc-800 border border-zinc-700"></div>
+            <div class="w-7 h-7 rounded-full bg-zinc-800 border border-zinc-700"></div>
+          </div>
+          <span class="text-zinc-400">Featured in <span class="text-white">Vogue</span>, <span class="text-white">Allure</span> &amp; <span class="text-white">Modern Salon</span></span>
+        </div>
+      </div>
+      
+      <!-- Interior photo -->
+      <div class="relative">
+        <img src="images/interior.jpg" alt="Lumina Salon interior — elegant minimalist space with leather chairs, brass mirrors, and warm natural light" 
+             class="w-full h-auto rounded-3xl shadow-2xl object-cover aspect-[16/10]">
+        <div class="absolute -bottom-5 -right-5 bg-zinc-900 border border-white/10 rounded-2xl px-6 py-4 text-sm max-w-[220px] hidden md:block">
+          <div class="text-amber-400 font-medium tracking-widest text-xs mb-px">OUR SPACE</div>
+          <div class="text-white">Designed for calm, crafted for beauty.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" class="max-w-screen-2xl mx-auto px-6 md:px-12 pt-20 pb-14">
+    <div class="flex flex-col items-center text-center mb-12">
+      <div class="uppercase tracking-[3px] text-xs text-amber-400/70 mb-2">SIGNATURE EXPERIENCES</div>
+      <h2 class="section-header text-5xl md:text-6xl tracking-tighter font-semibold">Services &amp; Pricing</h2>
+      <p class="mt-4 max-w-md text-zinc-400">Every service includes a personalized consultation, premium products, and a relaxing scalp ritual.</p>
+    </div>
+
+    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+      <!-- Service 1 -->
+      <div class="service-card border border-white/10 bg-zinc-900/60 rounded-3xl p-8 group">
+        <div class="w-9 h-9 mb-7 text-amber-400/90">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.6">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 10.5l4.72-4.72a.75.75 0 011.28.53v11.38a.75.75 0 01-1.28.53l-4.72-4.72M4.5 18.75h9a2.25 2.25 0 002.25-2.25v-9a2.25 2.25 0 00-2.25-2.25h-9A2.25 2.25 0 002.25 7.5v9a2.25 2.25 0 002.25 2.25z" />
+          </svg>
+        </div>
+        <h3 class="font-semibold text-2xl tracking-tight">Signature Haircut &amp; Finish</h3>
+        <p class="mt-3 text-zinc-400 leading-snug">Precision cut tailored to your features, bone structure, and lifestyle. Includes consultation, shampoo, and signature blowout.</p>
+        <div class="mt-8 flex items-baseline gap-x-2">
+          <span class="text-4xl font-semibold tracking-tight">$95</span>
+          <span class="text-sm text-amber-400/70">60 min</span>
+        </div>
+      </div>
+
+      <!-- Service 2 -->
+      <div class="service-card border border-white/10 bg-zinc-900/60 rounded-3xl p-8 group">
+        <div class="w-9 h-9 mb-7 text-amber-400/90">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.6">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M9.53 16.122a3 3 0 00-5.78 1.128 2.25 2.25 0 01-2.4 2.245 4.5 4.5 0 008.4-2.245c0-.399-.078-.78-.22-1.128zm0 0a15.998 15.998 0 003.388-1.62m-5.043-.025a15.994 15.994 0 011.622-3.395m3.42 3.42a15.995 15.995 0 004.764-4.648l3.876-5.814a1.151 1.151 0 00-1.597-1.597L14.146 6.32a15.996 15.996 0 00-4.649 4.763m3.42 3.42a6.776 6.776 0 00-3.42-3.42" />
+          </svg>
+        </div>
+        <h3 class="font-semibold text-2xl tracking-tight">Balayage &amp; Dimensional Color</h3>
+        <p class="mt-3 text-zinc-400 leading-snug">Hand-painted, lived-in color with natural movement and incredible dimension. Low-maintenance and stunning grow-out.</p>
+        <div class="mt-8 flex items-baseline gap-x-2">
+          <span class="text-4xl font-semibold tracking-tight">$185</span>
+          <span class="text-sm text-amber-400/70">120 min</span>
+        </div>
+      </div>
+
+      <!-- Service 3 -->
+      <div class="service-card border border-white/10 bg-zinc-900/60 rounded-3xl p-8 group">
+        <div class="w-9 h-9 mb-7 text-amber-400/90">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.6">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12z" />
+          </svg>
+        </div>
+        <h3 class="font-semibold text-2xl tracking-tight">Full Color Transformation</h3>
+        <p class="mt-3 text-zinc-400 leading-snug">Complete color change or corrective work. Root to ends with custom toner for the perfect tone and long-lasting vibrancy.</p>
+        <div class="mt-8 flex items-baseline gap-x-2">
+          <span class="text-4xl font-semibold tracking-tight">$145</span>
+          <span class="text-sm text-amber-400/70">90 min</span>
+        </div>
+      </div>
+
+      <!-- Service 4 -->
+      <div class="service-card border border-white/10 bg-zinc-900/60 rounded-3xl p-8 group">
+        <div class="w-9 h-9 mb-7 text-amber-400/90">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.6">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M9.813 15.904L9 18.75l-.813-2.846a4.5 4.5 0 00-3.09-3.09L2.25 12l2.846-.813a4.5 4.5 0 003.09-3.09L9 5.25l.813 2.846a4.5 4.5 0 003.09 3.09L15.75 12l-2.846.813a4.5 4.5 0 00-3.09 3.09zM18.259 8.715L18 9.75l-.259-1.035a3.375 3.375 0 00-2.455-2.456L14.25 6l1.036-.259a3.375 3.375 0 002.455-2.456L18 2.25l.259 1.035a3.375 3.375 0 002.456 2.456L21.75 6l-1.035.259a3.375 3.375 0 00-2.456 2.456zM16.894 20.567L16.5 21.75l-.394-1.183a2.25 2.25 0 00-1.423-1.423L13.5 18.75l1.183-.394a2.25 2.25 0 001.423-1.423l.394-1.183.394 1.183a2.25 2.25 0 001.423 1.423l1.183.394-1.183.394a2.25 2.25 0 00-1.423 1.423z" />
+          </svg>
+        </div>
+        <h3 class="font-semibold text-2xl tracking-tight">Signature Keratin Therapy</h3>
+        <p class="mt-3 text-zinc-400 leading-snug">Our exclusive smoothing treatment eliminates frizz and adds mirror-like shine for up to five months. Formaldehyde-free formula.</p>
+        <div class="mt-8 flex items-baseline gap-x-2">
+          <span class="text-4xl font-semibold tracking-tight">$275</span>
+          <span class="text-sm text-amber-400/70">150 min</span>
+        </div>
+      </div>
+
+      <!-- Service 5 -->
+      <div class="service-card border border-white/10 bg-zinc-900/60 rounded-3xl p-8 group">
+        <div class="w-9 h-9 mb-7 text-amber-400/90">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.6">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12z" />
+          </svg>
+        </div>
+        <h3 class="font-semibold text-2xl tracking-tight">Bridal &amp; Occasion Styling</h3>
+        <p class="mt-3 text-zinc-400 leading-snug">Bespoke updos, romantic waves, and elegant styles for weddings, galas, and life’s most photographed moments. Trial sessions available.</p>
+        <div class="mt-8 flex items-baseline gap-x-2">
+          <span class="text-4xl font-semibold tracking-tight">$165</span>
+          <span class="text-sm text-amber-400/70">60 min</span>
+        </div>
+      </div>
+
+      <!-- Service 6 -->
+      <div class="service-card border border-white/10 bg-zinc-900/60 rounded-3xl p-8 group">
+        <div class="w-9 h-9 mb-7 text-amber-400/90">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.6">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.042A8.967 8.967 0 006 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 016 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 016-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0018 18a8.967 8.967 0 00-6 2.292m0-14.25v14.25" />
+          </svg>
+        </div>
+        <h3 class="font-semibold text-2xl tracking-tight">Scalp Therapy &amp; Repair</h3>
+        <p class="mt-3 text-zinc-400 leading-snug">Deep conditioning, scalp exfoliation, and restorative treatments for dry, damaged, or thinning hair. Includes take-home protocol.</p>
+        <div class="mt-8 flex items-baseline gap-x-2">
+          <span class="text-4xl font-semibold tracking-tight">$85</span>
+          <span class="text-sm text-amber-400/70">45 min</span>
+        </div>
+      </div>
+    </div>
+    
+    <p class="text-center text-sm text-zinc-500 mt-9">All prices are starting points. Final quote provided during consultation.</p>
+  </section>
+
+  <!-- GALLERY -->
+  <section id="gallery" class="bg-zinc-900 py-16 border-y border-white/10">
+    <div class="max-w-screen-2xl mx-auto px-6 md:px-12">
+      <div class="flex flex-col md:flex-row md:items-end md:justify-between mb-9">
+        <div>
+          <div class="uppercase tracking-[3px] text-xs text-amber-400/70 mb-1">THE LUMINA LOOK</div>
+          <h2 class="section-header text-5xl tracking-tighter font-semibold">Signature Work</h2>
+        </div>
+        <p class="mt-3 md:mt-0 max-w-sm text-zinc-400">Real transformations. Real clients. Timeless results.</p>
+      </div>
+
+      <!-- Gallery Grid -->
+      <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 md:gap-4">
+        <div class="gallery-item group relative overflow-hidden rounded-2xl aspect-[4/3] bg-zinc-950">
+          <img src="images/gallery-01.jpg" alt="Sleek glossy jet-black blunt long bob haircut with perfect shine" class="gallery-img w-full h-full object-cover">
+          <div class="gallery-overlay absolute inset-0 bg-gradient-to-b from-black/10 to-black/60 flex items-end p-5">
+            <div class="text-white/90 text-xs tracking-widest">BLUNT PRECISION BOB</div>
+          </div>
+        </div>
+        
+        <div class="gallery-item group relative overflow-hidden rounded-2xl aspect-[4/3] bg-zinc-950">
+          <img src="images/gallery-02.jpg" alt="Multi-dimensional balayage with caramel and honey tones on long wavy hair" class="gallery-img w-full h-full object-cover">
+          <div class="gallery-overlay absolute inset-0 bg-gradient-to-b from-black/10 to-black/60 flex items-end p-5">
+            <div class="text-white/90 text-xs tracking-widest">LIVED-IN BALAYAGE</div>
+          </div>
+        </div>
+        
+        <div class="gallery-item group relative overflow-hidden rounded-2xl aspect-[4/3] bg-zinc-950">
+          <img src="images/gallery-03.jpg" alt="Textured modern pixie haircut in rich dark brown with auburn highlights" class="gallery-img w-full h-full object-cover">
+          <div class="gallery-overlay absolute inset-0 bg-gradient-to-b from-black/10 to-black/60 flex items-end p-5">
+            <div class="text-white/90 text-xs tracking-widest">TEXTURED PIXIE</div>
+          </div>
+        </div>
+        
+        <div class="gallery-item group relative overflow-hidden rounded-2xl aspect-[4/3] bg-zinc-950">
+          <img src="images/gallery-04.jpg" alt="Voluminous long natural curly hair with rich brown and caramel highlights" class="gallery-img w-full h-full object-cover">
+          <div class="gallery-overlay absolute inset-0 bg-gradient-to-b from-black/10 to-black/60 flex items-end p-5">
+            <div class="text-white/90 text-xs tracking-widest">NATURAL CURLS</div>
+          </div>
+        </div>
+        
+        <div class="gallery-item group relative overflow-hidden rounded-2xl aspect-[4/3] bg-zinc-950">
+          <img src="images/gallery-05.jpg" alt="Sleek platinum blonde shoulder-length blunt cut with curtain bangs" class="gallery-img w-full h-full object-cover">
+          <div class="gallery-overlay absolute inset-0 bg-gradient-to-b from-black/10 to-black/60 flex items-end p-5">
+            <div class="text-white/90 text-xs tracking-widest">PLATINUM BLONDE</div>
+          </div>
+        </div>
+        
+        <div class="gallery-item group relative overflow-hidden rounded-2xl aspect-[4/3] bg-zinc-950">
+          <img src="images/gallery-06.jpg" alt="Romantic rose gold and strawberry blonde soft waves on long hair" class="gallery-img w-full h-full object-cover">
+          <div class="gallery-overlay absolute inset-0 bg-gradient-to-b from-black/10 to-black/60 flex items-end p-5">
+            <div class="text-white/90 text-xs tracking-widest">ROSE GOLD WAVES</div>
+          </div>
+        </div>
+        
+        <div class="gallery-item group relative overflow-hidden rounded-2xl aspect-[4/3] bg-zinc-950">
+          <img src="images/gallery-07.jpg" alt="Polished chin-length layered chestnut bob with golden highlights" class="gallery-img w-full h-full object-cover">
+          <div class="gallery-overlay absolute inset-0 bg-gradient-to-b from-black/10 to-black/60 flex items-end p-5">
+            <div class="text-white/90 text-xs tracking-widest">CHESTNUT LOB</div>
+          </div>
+        </div>
+        
+        <div class="gallery-item group relative overflow-hidden rounded-2xl aspect-[4/3] bg-zinc-950">
+          <img src="images/gallery-08.jpg" alt="Trendy long shag with curtain bangs and rich auburn texture" class="gallery-img w-full h-full object-cover">
+          <div class="gallery-overlay absolute inset-0 bg-gradient-to-b from-black/10 to-black/60 flex items-end p-5">
+            <div class="text-white/90 text-xs tracking-widest">MODERN SHAG</div>
+          </div>
+        </div>
+      </div>
+      
+      <div class="text-center mt-8 text-xs tracking-widest text-zinc-500">Click any image to view full size</div>
+    </div>
+  </section>
+
+  <!-- TEAM / STYLISTS -->
+  <section id="stylists" class="max-w-screen-2xl mx-auto px-6 md:px-12 pt-20 pb-14">
+    <div class="text-center mb-11">
+      <div class="uppercase tracking-[3px] text-xs text-amber-400/70 mb-2">THE ARTISTS</div>
+      <h2 class="section-header text-5xl md:text-6xl tracking-tighter font-semibold">Meet Our Stylists</h2>
+    </div>
+
+    <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+      <!-- Elena -->
+      <div class="team-card group bg-zinc-900 border border-white/10 rounded-3xl overflow-hidden">
+        <div class="aspect-[3/3.15] overflow-hidden bg-zinc-950">
+          <img src="images/team-elena.jpg" alt="Elena Voss, Creative Director at Lumina Salon" class="w-full h-full object-cover">
+        </div>
+        <div class="p-7">
+          <div class="font-semibold text-xl tracking-tight">Elena Voss</div>
+          <div class="text-amber-400 text-sm tracking-widest">CREATIVE DIRECTOR</div>
+          <p class="mt-4 text-sm text-zinc-400 leading-relaxed">14 years shaping hair for runway and editorial. Elena creates architectural cuts that move with effortless grace.</p>
+          <div class="mt-4 text-[10px] tracking-[1px] text-amber-400/60">PRECISION CUTS • EDITORIAL STYLING</div>
+        </div>
+      </div>
+
+      <!-- Marcus -->
+      <div class="team-card group bg-zinc-900 border border-white/10 rounded-3xl overflow-hidden">
+        <div class="aspect-[3/3.15] overflow-hidden bg-zinc-950">
+          <img src="images/team-marcus.jpg" alt="Marcus Hale, Master Colorist at Lumina Salon" class="w-full h-full object-cover">
+        </div>
+        <div class="p-7">
+          <div class="font-semibold text-xl tracking-tight">Marcus Hale</div>
+          <div class="text-amber-400 text-sm tracking-widest">MASTER COLORIST</div>
+          <p class="mt-4 text-sm text-zinc-400 leading-relaxed">Internationally trained color specialist known for seamless, multidimensional, and truly low-maintenance color.</p>
+          <div class="mt-4 text-[10px] tracking-[1px] text-amber-400/60">BALAYAGE • CORRECTIVE COLOR • VIVID WORK</div>
+        </div>
+      </div>
+
+      <!-- Sophia -->
+      <div class="team-card group bg-zinc-900 border border-white/10 rounded-3xl overflow-hidden">
+        <div class="aspect-[3/3.15] overflow-hidden bg-zinc-950">
+          <img src="images/team-sophia.jpg" alt="Sophia Lang, Treatment & Restoration Specialist" class="w-full h-full object-cover">
+        </div>
+        <div class="p-7">
+          <div class="font-semibold text-xl tracking-tight">Sophia Lang</div>
+          <div class="text-amber-400 text-sm tracking-widest">TREATMENT SPECIALIST</div>
+          <p class="mt-4 text-sm text-zinc-400 leading-relaxed">Passionate about restoring hair health. Sophia brings damaged, over-processed hair back to luminous, resilient condition.</p>
+          <div class="mt-4 text-[10px] tracking-[1px] text-amber-400/60">KERATIN • SCALP THERAPY • REPAIR</div>
+        </div>
+      </div>
+
+      <!-- Isabella -->
+      <div class="team-card group bg-zinc-900 border border-white/10 rounded-3xl overflow-hidden">
+        <div class="aspect-[3/3.15] overflow-hidden bg-zinc-950">
+          <img src="images/team-isabella.jpg" alt="Isabella Ruiz, Bridal & Occasion Stylist at Lumina Salon" class="w-full h-full object-cover">
+        </div>
+        <div class="p-7">
+          <div class="font-semibold text-xl tracking-tight">Isabella Ruiz</div>
+          <div class="text-amber-400 text-sm tracking-widest">BRIDAL &amp; OCCASION</div>
+          <p class="mt-4 text-sm text-zinc-400 leading-relaxed">From intimate celebrations to high-profile events, Isabella crafts flawless, camera-ready styles that last all night.</p>
+          <div class="mt-4 text-[10px] tracking-[1px] text-amber-400/60">UPDOS • ROMANTIC WAVES • BRIDAL TRIALS</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="max-w-screen-2xl mx-auto px-6 md:px-12 pb-20 pt-6">
+    <div class="text-center mb-10">
+      <div class="uppercase tracking-[3px] text-xs text-amber-400/70 mb-1">GUEST VOICES</div>
+      <h2 class="text-4xl tracking-tighter font-semibold">What our clients say</h2>
+    </div>
+
+    <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+      <div class="testimonial border border-white/10 bg-zinc-900/60 rounded-3xl p-7">
+        <div class="text-amber-400 text-xl mb-3">“</div>
+        <p class="text-[15px] leading-relaxed text-zinc-200">Lumina completely transformed how I feel about my hair. Sophia brought my damaged color-treated hair back to life in a single visit. The cut is the best I’ve ever had.</p>
+        <div class="mt-6 text-xs">
+          <span class="font-medium text-white">— Lena Morales</span><br>
+          <span class="text-zinc-500">Keratin + Signature Cut, Portland</span>
+        </div>
+      </div>
+      
+      <div class="testimonial border border-white/10 bg-zinc-900/60 rounded-3xl p-7">
+        <div class="text-amber-400 text-xl mb-3">“</div>
+        <p class="text-[15px] leading-relaxed text-zinc-200">Marcus gave me the most beautiful, natural-looking balayage I’ve ever had. It grew out so gracefully I didn’t touch it for five months. People still ask where I get my hair done.</p>
+        <div class="mt-6 text-xs">
+          <span class="font-medium text-white">— Priya Sharma</span><br>
+          <span class="text-zinc-500">Balayage, Portland</span>
+        </div>
+      </div>
+      
+      <div class="testimonial border border-white/10 bg-zinc-900/60 rounded-3xl p-7">
+        <div class="text-amber-400 text-xl mb-3">“</div>
+        <p class="text-[15px] leading-relaxed text-zinc-200">Elena created the most perfect, modern long bob for me. It’s chic, easy to style, and somehow makes me look more polished even on rushed mornings. I’m never going anywhere else.</p>
+        <div class="mt-6 text-xs">
+          <span class="font-medium text-white">— Claire Beaumont</span><br>
+          <span class="text-zinc-500">Signature Haircut, Lake Oswego</span>
+        </div>
+      </div>
+      
+      <div class="testimonial border border-white/10 bg-zinc-900/60 rounded-3xl p-7">
+        <div class="text-amber-400 text-xl mb-3">“</div>
+        <p class="text-[15px] leading-relaxed text-zinc-200">Isabella did my wedding hair and my bridesmaids’ as well. Every single style held beautifully through photos, dinner, and dancing until 2am. She is an absolute artist.</p>
+        <div class="mt-6 text-xs">
+          <span class="font-medium text-white">— Sophia Patel</span><br>
+          <span class="text-zinc-500">Bridal Party Styling</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FINAL BOOKING CTA -->
+  <section class="bg-zinc-900 border-y border-white/10 py-16">
+    <div class="max-w-screen-2xl mx-auto px-6 md:px-12 text-center">
+      <div class="max-w-xl mx-auto">
+        <div class="text-amber-400 tracking-[3px] text-xs mb-2">YOUR HAIR DESERVES THIS</div>
+        <h2 class="text-4xl md:text-5xl tracking-tighter font-semibold leading-none">Ready for your<br>transformation?</h2>
+        <p class="mt-4 text-zinc-400">Appointments are limited. We recommend booking 3–5 weeks ahead for first-time guests.</p>
+        
+        <button data-action="book"
+                class="btn-gold mt-8 inline-block px-11 py-4 rounded-full text-sm tracking-[2.5px] font-medium shadow-xl">
+          BOOK YOUR APPOINTMENT
+        </button>
+        
+        <div class="mt-5 text-xs text-zinc-500 tracking-wider">OR CALL <a href="tel:5035550192" class="text-white hover:text-amber-400 transition">(503) 555-0192</a></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="max-w-screen-2xl mx-auto px-6 md:px-12 pt-16 pb-10 text-sm">
+    <div class="flex flex-col md:flex-row gap-y-12 md:gap-y-0 justify-between">
+      <div>
+        <div class="flex items-center gap-x-3 mb-4">
+          <div class="w-6 h-6 rounded-full border border-amber-400/70 flex items-center justify-center">
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-3 h-3 text-amber-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M14.25 6.087c0-.355.186-.676.401-.959.221-.29.349-.66.349-1.003 0-1.036-1.007-1.875-2.25-1.875s-2.25.84-2.25 1.875c0 .344.127.713.349 1.003.215.283.401.604.401.959v0a.75.75 0 01-.75.75H6.75a.75.75 0 01-.75-.75v-.013c0-.355.186-.676.401-.959.221-.29.349-.66.349-1.003 0-1.036-1.007-1.875-2.25-1.875s-2.25.84-2.25 1.875c0 .344.127.713.349 1.003.215.283.401.604.401.959v0" />
+            </svg>
+          </div>
+          <span class="logo text-xl tracking-[3px] text-white">LUMINA</span>
+        </div>
+        <div class="text-xs text-zinc-500 max-w-[240px]">A private salon experience in the heart of Portland’s Pearl District.</div>
+      </div>
+      
+      <div class="grid grid-cols-2 md:grid-cols-3 gap-x-16 gap-y-8 text-sm">
+        <div>
+          <div class="uppercase text-xs tracking-widest text-white/50 mb-3">VISIT US</div>
+          <div class="leading-tight text-zinc-300">
+            128 NW 11th Avenue<br>
+            Portland, OR 97209
+          </div>
+        </div>
+        
+        <div>
+          <div class="uppercase text-xs tracking-widest text-white/50 mb-3">HOURS</div>
+          <div class="space-y-px leading-tight text-zinc-400 text-[13px]">
+            <div>Tue–Wed: 9am – 7pm</div>
+            <div>Thu–Fri: 9am – 8pm</div>
+            <div>Saturday: 8am – 6pm</div>
+            <div class="text-white/40">Sunday &amp; Monday: Closed</div>
+          </div>
+        </div>
+        
+        <div>
+          <div class="uppercase text-xs tracking-widest text-white/50 mb-3">CONTACT</div>
+          <div class="space-y-1 text-zinc-300">
+            <a href="tel:5035550192" class="block hover:text-amber-400 transition">(503) 555-0192</a>
+            <a href="mailto:hello@luminasalon.co" class="block hover:text-amber-400 transition">hello@luminasalon.co</a>
+          </div>
+          <div class="mt-3 flex gap-x-4 text-white/60">
+            <a href="#" class="hover:text-amber-400 transition">IG</a>
+            <a href="#" class="hover:text-amber-400 transition">TT</a>
+            <a href="#" class="hover:text-amber-400 transition">PIN</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <div class="gold-divider my-10"></div>
+    
+    <div class="flex flex-col md:flex-row items-center justify-between text-xs text-white/40 gap-y-2">
+      <div>© 2026 Lumina Salon. All rights reserved.</div>
+      <div class="flex gap-x-5">
+        <a href="#" class="hover:text-white/70 transition">Privacy</a>
+        <a href="#" class="hover:text-white/70 transition">Cancellation Policy</a>
+        <a href="#" class="hover:text-white/70 transition">Accessibility</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- BOOKING MODAL -->
+  <div id="booking-modal" class="hidden fixed inset-0 z-[70] items-center justify-center bg-black/80 p-4">
+    <div id="modal-backdrop" class="absolute inset-0"></div>
+    
+    <div class="modal relative bg-zinc-900 w-full max-w-lg rounded-3xl overflow-hidden shadow-2xl border border-white/10">
+      <!-- Header -->
+      <div class="flex items-center justify-between px-7 py-5 border-b border-white/10">
+        <div>
+          <div class="font-semibold tracking-tight text-2xl">Book Your Appointment</div>
+          <div class="text-xs text-amber-400/70 tracking-widest">WE’LL CONFIRM WITHIN 2 HOURS</div>
+        </div>
+        <button id="modal-close" class="text-zinc-400 hover:text-white p-1">
+          <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.25" d="M6 18L18 6M6 6h12v12" />
+          </svg>
+        </button>
+      </div>
+
+      <!-- Form -->
+      <form id="booking-form" class="px-7 py-7 space-y-5">
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+          <div>
+            <label for="name" class="block text-xs tracking-widest text-white/60 mb-1.5">FULL NAME</label>
+            <input id="name" type="text" required class="form-input w-full bg-zinc-950 border border-white/15 focus:border-amber-400/70 rounded-2xl px-4 py-3 text-sm placeholder:text-white/30">
+          </div>
+          <div>
+            <label for="email" class="block text-xs tracking-widest text-white/60 mb-1.5">EMAIL ADDRESS</label>
+            <input id="email" type="email" required class="form-input w-full bg-zinc-950 border border-white/15 focus:border-amber-400/70 rounded-2xl px-4 py-3 text-sm placeholder:text-white/30">
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+          <div>
+            <label for="phone" class="block text-xs tracking-widest text-white/60 mb-1.5">PHONE NUMBER</label>
+            <input id="phone" type="tel" class="form-input w-full bg-zinc-950 border border-white/15 focus:border-amber-400/70 rounded-2xl px-4 py-3 text-sm placeholder:text-white/30" placeholder="(503) 555-1234">
+          </div>
+          <div>
+            <label for="service" class="block text-xs tracking-widest text-white/60 mb-1.5">PREFERRED SERVICE</label>
+            <select id="service" class="form-input w-full bg-zinc-950 border border-white/15 focus:border-amber-400/70 rounded-2xl px-4 py-3 text-sm text-white/90">
+              <option>Signature Haircut &amp; Finish — $95</option>
+              <option>Balayage &amp; Dimensional Color — $185</option>
+              <option>Full Color Transformation — $145</option>
+              <option>Signature Keratin Therapy — $275</option>
+              <option>Bridal &amp; Occasion Styling — $165</option>
+              <option>Scalp Therapy &amp; Repair — $85</option>
+              <option>Consultation Only</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+          <div>
+            <label for="date" class="block text-xs tracking-widest text-white/60 mb-1.5">PREFERRED DATE</label>
+            <input id="date" type="date" class="form-input w-full bg-zinc-950 border border-white/15 focus:border-amber-400/70 rounded-2xl px-4 py-3 text-sm text-white/90">
+          </div>
+          <div>
+            <label for="time" class="block text-xs tracking-widest text-white/60 mb-1.5">PREFERRED TIME</label>
+            <select id="time" class="form-input w-full bg-zinc-950 border border-white/15 focus:border-amber-400/70 rounded-2xl px-4 py-3 text-sm text-white/90">
+              <option>9:00 AM</option>
+              <option>10:00 AM</option>
+              <option>11:00 AM</option>
+              <option>12:00 PM</option>
+              <option>1:00 PM</option>
+              <option>2:00 PM</option>
+              <option>3:00 PM</option>
+              <option>4:00 PM</option>
+              <option>5:00 PM</option>
+              <option>6:00 PM</option>
+              <option>7:00 PM</option>
+            </select>
+          </div>
+        </div>
+
+        <div>
+          <label for="notes" class="block text-xs tracking-widest text-white/60 mb-1.5">NOTES OR SPECIAL REQUESTS</label>
+          <textarea id="notes" rows="2" class="form-input w-full bg-zinc-950 border border-white/15 focus:border-amber-400/70 rounded-2xl px-4 py-3 text-sm placeholder:text-white/30 resize-y" placeholder="First time guest, interested in balayage, have sensitive scalp..."></textarea>
+        </div>
+
+        <button type="submit"
+                class="w-full mt-2 py-4 rounded-2xl bg-amber-400 hover:bg-amber-300 active:bg-amber-500 transition font-medium tracking-widest text-sm text-zinc-950">
+          REQUEST APPOINTMENT
+        </button>
+        
+        <p class="text-center text-[10px] text-white/40 tracking-wide pt-1">This is a request. We will call or email to confirm.</p>
+      </form>
+
+      <!-- Success State (hidden initially) -->
+      <div id="booking-success" class="hidden px-7 py-10 text-center">
+        <div class="mx-auto w-14 h-14 rounded-full bg-emerald-500/10 flex items-center justify-center mb-5">
+          <svg xmlns="http://www.w3.org/2000/svg" class="w-8 h-8 text-emerald-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="3">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M5 10l7-7m0 0l7 7" />
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v18" />
+          </svg>
+        </div>
+        <div class="text-2xl tracking-tight font-medium">Thank you, we’ve received your request.</div>
+        <p class="mt-3 text-sm text-zinc-400 leading-relaxed max-w-[320px] mx-auto">
+          A member of our team will contact you within two hours to confirm your appointment time.
+        </p>
+        <button id="close-success"
+                class="mt-7 px-8 py-2.5 text-sm border border-white/20 hover:bg-white/5 transition rounded-full tracking-widest">
+          CLOSE
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- LIGHTBOX -->
+  <div id="lightbox" class="hidden fixed inset-0 z-[80] items-center justify-center bg-black/95 p-4">
+    <div class="relative max-w-[1100px] w-full">
+      <!-- Close -->
+      <button id="lightbox-close" 
+              class="absolute -top-3 -right-3 md:top-3 md:right-3 z-10 bg-zinc-900/90 hover:bg-zinc-800 text-white rounded-full p-3 border border-white/10 transition">
+        <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="3">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6h12v12" />
+        </svg>
+      </button>
+
+      <!-- Image -->
+      <img id="lightbox-img" class="lightbox mx-auto rounded-2xl shadow-2xl max-h-[82vh] w-auto" alt="Enlarged salon gallery image">
+
+      <!-- Controls -->
+      <div class="flex items-center justify-between mt-4 px-2 text-xs text-white/50 tracking-widest">
+        <button id="lightbox-prev"
+                class="flex items-center gap-x-2 hover:text-white transition px-4 py-2">
+          <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="3">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7" />
+          </svg>
+          PREV
+        </button>
+
+        <div id="lightbox-counter" class="tabular-nums font-mono"></div>
+
+        <button id="lightbox-next"
+                class="flex items-center gap-x-2 hover:text-white transition px-4 py-2">
+          NEXT
+          <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="3">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
