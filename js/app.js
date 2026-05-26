@@ -5,7 +5,6 @@ document.addEventListener('DOMContentLoaded', () => {
   const mobileMenuBtn = document.getElementById('mobile-menu-btn');
   const mobileMenu = document.getElementById('mobile-menu');
   const navLinks = document.querySelectorAll('.nav-link, .mobile-nav-link');
-  const bookButtons = document.querySelectorAll('[data-action="book"]');
   const bookingModal = document.getElementById('booking-modal');
   const bookingForm = document.getElementById('booking-form');
   const modalClose = document.getElementById('modal-close');
@@ -107,13 +106,7 @@ document.addEventListener('DOMContentLoaded', () => {
     bookingModal.classList.add('hidden');
   }
 
-  // Open modal from any book button
-  bookButtons.forEach(btn => {
-    btn.addEventListener('click', (e) => {
-      e.preventDefault();
-      openBookingModal();
-    });
-  });
+  // Note: Booking buttons were converted to direct phone call links (tel:8888888888)
 
   // Close handlers
   if (modalClose) modalClose.addEventListener('click', closeBookingModal);
